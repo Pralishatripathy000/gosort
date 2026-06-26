@@ -1,3 +1,10 @@
+<div align "center">
+<img width="1536" height="1024" alt="ce0be05e-ec3a-4a69-b09e-7b647628f0f0" src="https://github.com/user-attachments/assets/82cdc1f8-fbd6-425b-ad80-97497ccecb50" />
+
+
+
+<div/>
+
 # 📂 GoSort
 
 > A lightweight CLI tool written in Go that automatically organizes files into folders based on their file type.
